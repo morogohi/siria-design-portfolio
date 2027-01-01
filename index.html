@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIRIA Design Studio — Design Assets Portfolio</title>
+<meta name="description" content="SIRIA Design Studio portfolio — original vector and procedural design assets: background scenes, transparent decorative elements, icon sets and wallpapers. Contact morogohi@gmail.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #14203c;
+    --ink-soft: #4a5670;
+    --gold: #b08a3e;
+    --cream: #faf7f0;
+    --paper: #ffffff;
+    --navy: #101a33;
+    --line: #e7e0d2;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--cream); color: var(--ink); font-family: 'Inter', -apple-system, Segoe UI, Roboto, 'Noto Sans KR', sans-serif; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(1180px, 92vw); margin: 0 auto; }
+
+  header.site { position: sticky; top: 0; z-index: 20; background: rgba(250,247,240,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; }
+  .brand { display: flex; flex-direction: column; text-decoration: none; }
+  .brand strong { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.45rem; letter-spacing: .08em; font-weight: 700; }
+  .brand small { font-size: .68rem; letter-spacing: .32em; color: var(--gold); text-transform: uppercase; }
+  nav a { margin-left: 22px; text-decoration: none; font-size: .9rem; color: var(--ink-soft); }
+  nav a:hover { color: var(--ink); }
+  .mail-btn { display: inline-block; padding: 8px 16px; border: 1px solid var(--ink); border-radius: 999px; text-decoration: none; font-size: .86rem; font-weight: 500; }
+  .mail-btn:hover { background: var(--ink); color: #fff; }
+
+  .hero { padding: 78px 0 54px; border-bottom: 1px solid var(--line); }
+  .hero .eyebrow { font-size: .74rem; letter-spacing: .3em; color: var(--gold); text-transform: uppercase; margin: 0 0 14px; }
+  .hero h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(2.4rem, 5.2vw, 4.2rem); line-height: 1.08; margin: 0 0 18px; letter-spacing: .01em; }
+  .hero p.lead { max-width: 640px; font-size: 1.06rem; color: var(--ink-soft); margin: 0 0 28px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px 14px; align-items: center; }
+  .btn-primary { background: var(--ink); color: #fff; padding: 12px 22px; border-radius: 999px; text-decoration: none; font-weight: 500; font-size: .95rem; }
+  .btn-ghost { border: 1px solid var(--ink); padding: 11px 20px; border-radius: 999px; text-decoration: none; font-size: .95rem; }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: 10px 34px; margin-top: 34px; font-size: .86rem; color: var(--ink-soft); }
+  .hero-meta b { color: var(--ink); font-weight: 600; }
+
+  .stores { padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .stores .row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+  .stores .label { font-size: .72rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin-right: 8px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); text-decoration: none; font-size: .86rem; }
+  .chip:hover { border-color: var(--ink); }
+  .chip::after { content: "↗"; font-size: .78em; color: var(--gold); }
+
+  main { padding: 18px 0 30px; }
+  .collection { padding: 46px 0 10px; }
+  .collection-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; margin-bottom: 22px; }
+  .collection-head h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.7rem, 3vw, 2.2rem); font-weight: 600; margin: 0; }
+  .collection-head p { margin: 0; color: var(--ink-soft); font-size: .95rem; max-width: 620px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 22px; }
+  .tile { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+  .tile-btn { display: block; width: 100%; padding: 0; border: 0; background: #0f1730; cursor: zoom-in; aspect-ratio: 4 / 3; overflow: hidden; }
+  .tile-btn img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+  .tile--alpha .tile-btn { background: radial-gradient(120% 120% at 20% 10%, #2a3560 0%, #10162c 60%, #0a0f20 100%); }
+  .tile--alpha .tile-btn img { object-fit: contain; padding: 6%; }
+  .tile-btn:hover img { transform: scale(1.035); }
+  .tile figcaption { padding: 14px 16px 16px; }
+  .tile h3 { margin: 0 0 5px; font-size: 1rem; font-weight: 600; }
+  .tile p { margin: 0 0 10px; font-size: .84rem; color: var(--ink-soft); }
+  .tag { display: inline-block; font-size: .72rem; letter-spacing: .04em; color: var(--gold); border-top: 1px solid var(--line); padding-top: 8px; width: 100%; }
+
+  .about { margin-top: 48px; background: var(--navy); color: #eef1f8; border-radius: 20px; padding: 46px clamp(24px, 5vw, 56px); }
+  .about h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 0 0 14px; }
+  .about p { max-width: 720px; color: #c6cee2; margin: 0 0 14px; }
+  .about .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin-top: 30px; }
+  .about .col h3 { font-size: .74rem; letter-spacing: .24em; text-transform: uppercase; color: #d9b970; margin: 0 0 8px; }
+  .about .col p { font-size: .92rem; margin: 0; }
+  .about a { color: #fff; }
+
+  .contact { padding: 54px 0 20px; text-align: center; }
+  .contact h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 600; margin: 0 0 10px; }
+  .contact p { color: var(--ink-soft); margin: 0 0 22px; }
+  .contact .email { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.5rem, 3vw, 2.1rem); color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--gold); padding-bottom: 2px; }
+  .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 26px; }
+
+  footer.site { border-top: 1px solid var(--line); padding: 26px 0 40px; font-size: .82rem; color: var(--ink-soft); }
+  footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
+  footer a { text-decoration: none; }
+
+  dialog.lightbox { border: 0; padding: 0; background: transparent; max-width: min(1200px, 96vw); width: 100%; }
+  dialog.lightbox::backdrop { background: rgba(8, 12, 24, .86); }
+  .lb-inner { background: var(--paper); border-radius: 16px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,.45); }
+  .lb-media { background: #0f1730; display: flex; align-items: center; justify-content: center; max-height: 74vh; }
+  .lb-media img { max-width: 100%; max-height: 74vh; display: block; object-fit: contain; }
+  .lb-meta { padding: 16px 22px 20px; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .lb-meta h3 { margin: 0 0 4px; font-size: 1.08rem; }
+  .lb-meta p { margin: 0; font-size: .86rem; color: var(--ink-soft); max-width: 720px; }
+  .lb-meta .tag { border: 0; padding: 0; width: auto; white-space: nowrap; }
+  .lb-close { position: fixed; top: 18px; right: 22px; background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 8px 14px; cursor: pointer; font-size: .85rem; }
+  @media (max-width: 720px) {
+    nav { display: none; }
+    .hero { padding: 52px 0 40px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><strong>SIRIA DESIGN STUDIO</strong><small>Design Assets Portfolio</small></a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="mail-btn" href="mailto:morogohi@gmail.com">morogohi@gmail.com</a>
+  </div>
+</header>
+
+<div id="top"></div>
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Portfolio · 2027</p>
+    <h1>Original design assets for<br>creators, brands &amp; makers.</h1>
+    <p class="lead">SIRIA Design Studio creates vector and procedurally rendered design assets — atmospheric background scenes, transparent decorative elements, icon sets and wallpapers — ready for commercial use.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#work">View the collection ↓</a>
+      <a class="btn-ghost" href="mailto:morogohi@gmail.com">morogohi@gmail.com</a>
+    </div>
+    <div class="hero-meta">
+      <span><b>20</b> selected works</span>
+      <span><b>4</b> collections</span>
+      <span>Up to <b>4000 × 3000 px</b></span>
+      <span>Transparent PNG elements &amp; vector icons</span>
+    </div>
+  </div>
+</section>
+
+<section class="stores">
+  <div class="wrap row">
+    <span class="label">Find our assets</span>
+    <a class="chip" href="https://payhip.com/siriamusic" target="_blank" rel="noopener">Payhip Store</a>
+    <a class="chip" href="https://morogohi.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+    <a class="chip" href="https://ko-fi.com/siriamusic" target="_blank" rel="noopener">Ko-fi Shop</a>
+    <a class="chip" href="https://siriamusic.com" target="_blank" rel="noopener">siriamusic.com</a>
+  </div>
+</section>
+
+<main class="wrap" id="work">
+      <section class="collection" id="kpop">
+        <div class="collection-head">
+          <h2>K-Pop Stage & Neon</h2>
+          <p>Concert-ready backgrounds and transparent overlay elements for music, events and fan content.</p>
+        </div>
+        <div class="grid">
+        <figure class="tile" data-slug="kpop-neon-spotlight">
+          <button class="tile-btn" type="button" data-slug="kpop-neon-spotlight" aria-label="View Neon Spotlight Stage">
+            <img src="assets/thumbs/kpop-neon-spotlight.webp" alt="Neon Spotlight Stage — Deep indigo stage washed in magenta and cyan spotlight beams on a polished reflective floor." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Neon Spotlight Stage</h3>
+            <p>Deep indigo stage washed in magenta and cyan spotlight beams on a polished reflective floor.</p>
+            <span class="tag">4000 × 3000 px · JPG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-slug="kpop-violet-laser">
+          <button class="tile-btn" type="button" data-slug="kpop-violet-laser" aria-label="View Violet Laser Show">
+            <img src="assets/thumbs/kpop-violet-laser.webp" alt="Violet Laser Show — A fan of violet and pink laser beams cutting across a starlit concert sky." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Violet Laser Show</h3>
+            <p>A fan of violet and pink laser beams cutting across a starlit concert sky.</p>
+            <span class="tag">4000 × 3000 px · JPG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-slug="kpop-retro-synthwave">
+          <button class="tile-btn" type="button" data-slug="kpop-retro-synthwave" aria-label="View Retro Synthwave Grid Stage">
+            <img src="assets/thumbs/kpop-retro-synthwave.webp" alt="Retro Synthwave Grid Stage — A striped sunset over a neon perspective grid — a retro-futurist stage backdrop." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Retro Synthwave Grid Stage</h3>
+            <p>A striped sunset over a neon perspective grid — a retro-futurist stage backdrop.</p>
+            <span class="tag">4000 × 3000 px · JPG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-slug="kpop-soundwave-ribbon">
+          <button class="tile-btn" type="button" data-slug="kpop-soundwave-ribbon" aria-label="View Soundwave Ribbon">
+            <img src="assets/thumbs/kpop-soundwave-ribbon.webp" alt="Soundwave Ribbon — Glowing ribbon waves of cyan, pink and gold flowing over midnight blue." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Soundwave Ribbon</h3>
+            <p>Glowing ribbon waves of cyan, pink and gold flowing over midnight blue.</p>
+            <span class="tag">4000 × 3000 px · JPG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile tile--alpha" data-slug="kpop-light-stick">
+          <button class="tile-btn" type="button" data-slug="kpop-light-stick" aria-label="View Star Light Stick">
+            <img src="assets/thumbs/kpop-light-stick.webp" alt="Star Light Stick — A handheld concert light stick with a glowing star orb, rendered as a transparent overlay element." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Star Light Stick</h3>
+            <p>A handheld concert light stick with a glowing star orb, rendered as a transparent overlay element.</p>
+            <span class="tag">2500 × 2500 px · Transparent PNG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile tile--alpha" data-slug="kpop-disco-ball">
+          <button class="tile-btn" type="button" data-slug="kpop-disco-ball" aria-label="View Mirror Disco Ball">
+            <img src="assets/thumbs/kpop-disco-ball.webp" alt="Mirror Disco Ball — A faceted silver disco ball with soft prism reflections and star sparkles." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Mirror Disco Ball</h3>
+            <p>A faceted silver disco ball with soft prism reflections and star sparkles.</p>
+            <span class="tag">2500 × 2500 px · Transparent PNG</span>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="collection" id="seollal">
+        <div class="collection-head">
+          <h2>Lunar New Year 2027</h2>
+          <p>A Korean New Year collection in red silk, gold and hanji textures, with festive icon elements.</p>
+        </div>
+        <div class="grid">
+        <figure class="tile" data-slug="seollal-red-hanji">
+          <button class="tile-btn" type="button" data-slug="seollal-red-hanji" aria-label="View Red Hanji & Gold Cloud">
+            <img src="assets/thumbs/seollal-red-hanji.webp" alt="Red Hanji & Gold Cloud — Crimson handmade-paper texture with swirling golden cloud ornaments in every corner." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Red Hanji & Gold Cloud</h3>
+            <p>Crimson handmade-paper texture with swirling golden cloud ornaments in every corner.</p>
+            <span class="tag">4000 × 3000 px · JPG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-slug="seollal-navy-plum-frame">
+          <button class="tile-btn" type="button" data-slug="seollal-navy-plum-frame" aria-label="View Navy Silk & Gold Plum Frame">
+            <img src="assets/thumbs/seollal-navy-plum-frame.webp" alt="Navy Silk & Gold Plum Frame — Midnight navy silk with an ornate golden plum-blossom frame and drifting petals." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Navy Silk & Gold Plum Frame</h3>
+            <p>Midnight navy silk with an ornate golden plum-blossom frame and drifting petals.</p>
+            <span class="tag">4000 × 3000 px · JPG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-slug="seollal-dawn-mountain">
+          <button class="tile-btn" type="button" data-slug="seollal-dawn-mountain" aria-label="View Dawn Over Snow Mountains">
+            <img src="assets/thumbs/seollal-dawn-mountain.webp" alt="Dawn Over Snow Mountains — A purple winter sunrise spilling light between layered snow ridges." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Dawn Over Snow Mountains</h3>
+            <p>A purple winter sunrise spilling light between layered snow ridges.</p>
+            <span class="tag">4000 × 3000 px · JPG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile tile--alpha" data-slug="seollal-red-sheep">
+          <button class="tile-btn" type="button" data-slug="seollal-red-sheep" aria-label="View Red Sheep 2027 Mascot">
+            <img src="assets/thumbs/seollal-red-sheep.webp" alt="Red Sheep 2027 Mascot — A fluffy lucky sheep character in vermilion, a cheerful emblem for the Year of the Sheep." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Red Sheep 2027 Mascot</h3>
+            <p>A fluffy lucky sheep character in vermilion, a cheerful emblem for the Year of the Sheep.</p>
+            <span class="tag">2500 × 2500 px · Transparent PNG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile tile--alpha" data-slug="seollal-lantern-pair">
+          <button class="tile-btn" type="button" data-slug="seollal-lantern-pair" aria-label="View Cheongsachorong Lantern Pair">
+            <img src="assets/thumbs/seollal-lantern-pair.webp" alt="Cheongsachorong Lantern Pair — A traditional blue-and-red silk lantern pair hanging from a curved bar with gold tassels." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Cheongsachorong Lantern Pair</h3>
+            <p>A traditional blue-and-red silk lantern pair hanging from a curved bar with gold tassels.</p>
+            <span class="tag">2500 × 2500 px · Transparent PNG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile tile--alpha" data-slug="seollal-2027-badge">
+          <button class="tile-btn" type="button" data-slug="seollal-2027-badge" aria-label="View 2027 Gold Metallic Badge">
+            <img src="assets/thumbs/seollal-2027-badge.webp" alt="2027 Gold Metallic Badge — Brushed-gold 2027 numerals inside a delicate circular filigree frame." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>2027 Gold Metallic Badge</h3>
+            <p>Brushed-gold 2027 numerals inside a delicate circular filigree frame.</p>
+            <span class="tag">2500 × 2500 px · Transparent PNG</span>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="collection" id="glow">
+        <div class="collection-head">
+          <h2>Golden Hour & Midnight</h2>
+          <p>Soft celebratory scene backdrops and warm decorative elements for seasonal designs.</p>
+        </div>
+        <div class="grid">
+        <figure class="tile" data-slug="glow-sunrise-clouds">
+          <button class="tile-btn" type="button" data-slug="glow-sunrise-clouds" aria-label="View Sunrise Clouds">
+            <img src="assets/thumbs/glow-sunrise-clouds.webp" alt="Sunrise Clouds — Layered peach, rose and violet clouds rising around a glowing sunburst." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Sunrise Clouds</h3>
+            <p>Layered peach, rose and violet clouds rising around a glowing sunburst.</p>
+            <span class="tag">4000 × 3000 px · JPG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-slug="glow-starry-sky">
+          <button class="tile-btn" type="button" data-slug="glow-starry-sky" aria-label="View Winter Starry Sky">
+            <img src="assets/thumbs/glow-starry-sky.webp" alt="Winter Starry Sky — A quiet midnight-blue sky sprinkled with soft stars and a faint Milky Way." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Winter Starry Sky</h3>
+            <p>A quiet midnight-blue sky sprinkled with soft stars and a faint Milky Way.</p>
+            <span class="tag">4000 × 3000 px · JPG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile tile--alpha" data-slug="glow-warm-candle">
+          <button class="tile-btn" type="button" data-slug="glow-warm-candle" aria-label="View Warm Candle">
+            <img src="assets/thumbs/glow-warm-candle.webp" alt="Warm Candle — A glass candle glowing with amber light, a cozy accent for festive layouts." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Warm Candle</h3>
+            <p>A glass candle glowing with amber light, a cozy accent for festive layouts.</p>
+            <span class="tag">2500 × 2500 px · Transparent PNG</span>
+          </figcaption>
+        </figure>
+        <figure class="tile tile--alpha" data-slug="glow-lucky-pouch">
+          <button class="tile-btn" type="button" data-slug="glow-lucky-pouch" aria-label="View Lucky Pouch">
+            <img src="assets/thumbs/glow-lucky-pouch.webp" alt="Lucky Pouch — A red silk fortune pouch with a gold coin emblem, tassels and plum blossoms." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Lucky Pouch</h3>
+            <p>A red silk fortune pouch with a gold coin emblem, tassels and plum blossoms.</p>
+            <span class="tag">2500 × 2500 px · Transparent PNG</span>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+      <section class="collection" id="icons">
+        <div class="collection-head">
+          <h2>Music Icons & 2027 Wallpapers</h2>
+          <p>Flat vector music icons alongside 4K desktop wallpapers from the 2027 series.</p>
+        </div>
+        <div class="grid">
+        <figure class="tile" data-slug="icon-vinyl-record">
+          <button class="tile-btn" type="button" data-slug="icon-vinyl-record" aria-label="View Vinyl Record Icon">
+            <img src="assets/thumbs/icon-vinyl-record.webp" alt="Vinyl Record Icon — A bold flat vector icon of a vinyl record in navy and coral, for music apps and packaging." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Vinyl Record Icon</h3>
+            <p>A bold flat vector icon of a vinyl record in navy and coral, for music apps and packaging.</p>
+            <span class="tag">620 × 620 px · Vector icon</span>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-slug="icon-cassette-tape">
+          <button class="tile-btn" type="button" data-slug="icon-cassette-tape" aria-label="View Cassette Tape Icon">
+            <img src="assets/thumbs/icon-cassette-tape.webp" alt="Cassette Tape Icon — A retro cassette tape in cream and coral with a clean flat silhouette." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Cassette Tape Icon</h3>
+            <p>A retro cassette tape in cream and coral with a clean flat silhouette.</p>
+            <span class="tag">620 × 620 px · Vector icon</span>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-slug="icon-turntable">
+          <button class="tile-btn" type="button" data-slug="icon-turntable" aria-label="View Turntable Icon">
+            <img src="assets/thumbs/icon-turntable.webp" alt="Turntable Icon — A flat turntable with arm, knob and spinning vinyl in navy, cream and gold." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Turntable Icon</h3>
+            <p>A flat turntable with arm, knob and spinning vinyl in navy, cream and gold.</p>
+            <span class="tag">1000 × 1000 px · Vector icon</span>
+          </figcaption>
+        </figure>
+        <figure class="tile" data-slug="wallpaper-aurora-mint">
+          <button class="tile-btn" type="button" data-slug="wallpaper-aurora-mint" aria-label="View Aurora Mint 2027 Wallpaper">
+            <img src="assets/thumbs/wallpaper-aurora-mint.webp" alt="Aurora Mint 2027 Wallpaper — An aurora of mint and teal light across a deep navy sky — 4K desktop wallpaper from the 2027 collection." loading="lazy" width="900" height="675">
+          </button>
+          <figcaption>
+            <h3>Aurora Mint 2027 Wallpaper</h3>
+            <p>An aurora of mint and teal light across a deep navy sky — 4K desktop wallpaper from the 2027 collection.</p>
+            <span class="tag">3840 × 2160 px · PNG</span>
+          </figcaption>
+        </figure>
+        </div>
+      </section>
+</main>
+
+<section class="wrap">
+  <div class="about" id="about">
+    <h2>About the studio</h2>
+    <p>SIRIA Design Studio is an independent design practice producing original visual assets with a focus on color, light and story. Our catalog spans festive and seasonal backgrounds, transparent decoration elements, flat icon sets and high-resolution wallpapers — each piece built from scratch as vector geometry and procedural rendering.</p>
+    <p>Every asset in this portfolio is an original work created by SIRIA Design Studio and is available for licensing. Extended and commercial licenses are offered through our storefronts.</p>
+    <div class="cols">
+      <div class="col">
+        <h3>What we make</h3>
+        <p>Background scenes · Transparent overlay elements · Icon sets · Wallpapers · Printable templates</p>
+      </div>
+      <div class="col">
+        <h3>File formats</h3>
+        <p>High-resolution JPG &amp; PNG · Transparent RGBA PNG · Vector icons · 4K and mobile wallpapers</p>
+      </div>
+      <div class="col">
+        <h3>Licensing</h3>
+        <p>Personal and commercial licenses available. For extended or custom work, write to <a href="mailto:morogohi@gmail.com">morogohi@gmail.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <p>Licensing, commissions or wholesale inquiries — we reply to every message.</p>
+    <a class="email" href="mailto:morogohi@gmail.com">morogohi@gmail.com</a>
+    <div class="contact-links">
+      <a class="chip" href="https://payhip.com/siriamusic" target="_blank" rel="noopener">Payhip Store</a>
+      <a class="chip" href="https://morogohi.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+      <a class="chip" href="https://ko-fi.com/siriamusic" target="_blank" rel="noopener">Ko-fi Shop</a>
+      <a class="chip" href="https://siriamusic.com" target="_blank" rel="noopener">siriamusic.com</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap row">
+    <span>© 2027 SIRIA Design Studio · Original vector &amp; procedural design assets</span>
+    <span><a href="mailto:morogohi@gmail.com">morogohi@gmail.com</a> · <a href="https://payhip.com/siriamusic" target="_blank" rel="noopener">Payhip</a> · <a href="https://morogohi.gumroad.com" target="_blank" rel="noopener">Gumroad</a> · <a href="https://ko-fi.com/siriamusic" target="_blank" rel="noopener">Ko-fi</a></span>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Artwork preview">
+  <div class="lb-inner">
+    <div class="lb-media"><img id="lb-img" src="" alt=""></div>
+    <div class="lb-meta">
+      <div><h3 id="lb-title"></h3><p id="lb-desc"></p></div>
+      <span class="tag" id="lb-tag"></span>
+    </div>
+  </div>
+</dialog>
+<button class="lb-close" id="lb-close" type="button" hidden>Close ✕</button>
+
+<script>
+  const works = [
+    {'slug': 'kpop-neon-spotlight', 'title': 'Neon Spotlight Stage', 'desc': 'Deep indigo stage washed in magenta and cyan spotlight beams on a polished reflective floor.', 'tag': '4000 × 3000 px · JPG', 'alpha': False},
+    {'slug': 'kpop-violet-laser', 'title': 'Violet Laser Show', 'desc': 'A fan of violet and pink laser beams cutting across a starlit concert sky.', 'tag': '4000 × 3000 px · JPG', 'alpha': False},
+    {'slug': 'kpop-retro-synthwave', 'title': 'Retro Synthwave Grid Stage', 'desc': 'A striped sunset over a neon perspective grid — a retro-futurist stage backdrop.', 'tag': '4000 × 3000 px · JPG', 'alpha': False},
+    {'slug': 'kpop-soundwave-ribbon', 'title': 'Soundwave Ribbon', 'desc': 'Glowing ribbon waves of cyan, pink and gold flowing over midnight blue.', 'tag': '4000 × 3000 px · JPG', 'alpha': False},
+    {'slug': 'kpop-light-stick', 'title': 'Star Light Stick', 'desc': 'A handheld concert light stick with a glowing star orb, rendered as a transparent overlay element.', 'tag': '2500 × 2500 px · Transparent PNG', 'alpha': True},
+    {'slug': 'kpop-disco-ball', 'title': 'Mirror Disco Ball', 'desc': 'A faceted silver disco ball with soft prism reflections and star sparkles.', 'tag': '2500 × 2500 px · Transparent PNG', 'alpha': True},
+    {'slug': 'seollal-red-hanji', 'title': 'Red Hanji & Gold Cloud', 'desc': 'Crimson handmade-paper texture with swirling golden cloud ornaments in every corner.', 'tag': '4000 × 3000 px · JPG', 'alpha': False},
+    {'slug': 'seollal-navy-plum-frame', 'title': 'Navy Silk & Gold Plum Frame', 'desc': 'Midnight navy silk with an ornate golden plum-blossom frame and drifting petals.', 'tag': '4000 × 3000 px · JPG', 'alpha': False},
+    {'slug': 'seollal-dawn-mountain', 'title': 'Dawn Over Snow Mountains', 'desc': 'A purple winter sunrise spilling light between layered snow ridges.', 'tag': '4000 × 3000 px · JPG', 'alpha': False},
+    {'slug': 'seollal-red-sheep', 'title': 'Red Sheep 2027 Mascot', 'desc': 'A fluffy lucky sheep character in vermilion, a cheerful emblem for the Year of the Sheep.', 'tag': '2500 × 2500 px · Transparent PNG', 'alpha': True},
+    {'slug': 'seollal-lantern-pair', 'title': 'Cheongsachorong Lantern Pair', 'desc': 'A traditional blue-and-red silk lantern pair hanging from a curved bar with gold tassels.', 'tag': '2500 × 2500 px · Transparent PNG', 'alpha': True},
+    {'slug': 'seollal-2027-badge', 'title': '2027 Gold Metallic Badge', 'desc': 'Brushed-gold 2027 numerals inside a delicate circular filigree frame.', 'tag': '2500 × 2500 px · Transparent PNG', 'alpha': True},
+    {'slug': 'glow-sunrise-clouds', 'title': 'Sunrise Clouds', 'desc': 'Layered peach, rose and violet clouds rising around a glowing sunburst.', 'tag': '4000 × 3000 px · JPG', 'alpha': False},
+    {'slug': 'glow-starry-sky', 'title': 'Winter Starry Sky', 'desc': 'A quiet midnight-blue sky sprinkled with soft stars and a faint Milky Way.', 'tag': '4000 × 3000 px · JPG', 'alpha': False},
+    {'slug': 'glow-warm-candle', 'title': 'Warm Candle', 'desc': 'A glass candle glowing with amber light, a cozy accent for festive layouts.', 'tag': '2500 × 2500 px · Transparent PNG', 'alpha': True},
+    {'slug': 'glow-lucky-pouch', 'title': 'Lucky Pouch', 'desc': 'A red silk fortune pouch with a gold coin emblem, tassels and plum blossoms.', 'tag': '2500 × 2500 px · Transparent PNG', 'alpha': True},
+    {'slug': 'icon-vinyl-record', 'title': 'Vinyl Record Icon', 'desc': 'A bold flat vector icon of a vinyl record in navy and coral, for music apps and packaging.', 'tag': '620 × 620 px · Vector icon', 'alpha': False},
+    {'slug': 'icon-cassette-tape', 'title': 'Cassette Tape Icon', 'desc': 'A retro cassette tape in cream and coral with a clean flat silhouette.', 'tag': '620 × 620 px · Vector icon', 'alpha': False},
+    {'slug': 'icon-turntable', 'title': 'Turntable Icon', 'desc': 'A flat turntable with arm, knob and spinning vinyl in navy, cream and gold.', 'tag': '1000 × 1000 px · Vector icon', 'alpha': False},
+    {'slug': 'wallpaper-aurora-mint', 'title': 'Aurora Mint 2027 Wallpaper', 'desc': 'An aurora of mint and teal light across a deep navy sky — 4K desktop wallpaper from the 2027 collection.', 'tag': '3840 × 2160 px · PNG', 'alpha': False}
+  ];
+  const bySlug = Object.fromEntries(works.map(w => [w.slug, w]));
+  const dlg = document.getElementById('lightbox');
+  const closeBtn = document.getElementById('lb-close');
+  document.querySelectorAll('.tile-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const w = bySlug[btn.dataset.slug];
+      const img = document.getElementById('lb-img');
+      img.src = 'assets/large/' + w.slug + '.webp';
+      img.alt = w.title;
+      document.getElementById('lb-title').textContent = w.title;
+      document.getElementById('lb-desc').textContent = w.desc;
+      document.getElementById('lb-tag').textContent = w.tag;
+      dlg.showModal();
+      closeBtn.hidden = false;
+    });
+  });
+  function closeLb() { if (dlg.open) dlg.close(); closeBtn.hidden = true; }
+  closeBtn.addEventListener('click', closeLb);
+  dlg.addEventListener('click', e => { if (e.target === dlg) closeLb(); });
+  dlg.addEventListener('close', () => { closeBtn.hidden = true; });
+</script>
+</body>
+</html>
