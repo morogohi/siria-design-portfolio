@@ -95,7 +95,8 @@
   .lb-meta h3 { margin: 0 0 4px; font-size: 1.08rem; }
   .lb-meta p { margin: 0; font-size: .86rem; color: var(--ink-soft); max-width: 720px; }
   .lb-meta .tag { border: 0; padding: 0; width: auto; white-space: nowrap; }
-  .lb-close { position: fixed; top: 18px; right: 22px; background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 8px 14px; cursor: pointer; font-size: .85rem; }
+  .lb-side { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .lb-close { background: var(--ink); color: #fff; border: 0; border-radius: 999px; padding: 8px 14px; cursor: pointer; font-size: .82rem; }
   @media (max-width: 720px) {
     nav { display: none; }
     .hero { padding: 52px 0 40px; }
@@ -424,12 +425,11 @@
 </footer>
 
 <dialog class="lightbox" id="lightbox" aria-label="Artwork preview">
-  <button class="lb-close" id="lb-close" type="button" hidden>Close ✕</button>
   <div class="lb-inner">
     <div class="lb-media"><img id="lb-img" src="" alt=""></div>
     <div class="lb-meta">
       <div><h3 id="lb-title"></h3><p id="lb-desc"></p></div>
-      <span class="tag" id="lb-tag"></span>
+      <div class="lb-side"><span class="tag" id="lb-tag"></span><button class="lb-close" id="lb-close" type="button">Close ✕</button></div>
     </div>
   </div>
 </dialog>
